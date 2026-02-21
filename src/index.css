@@ -1,0 +1,68 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Colors */
+.text-main {
+  color: #16423c;
+}
+
+.text-background {
+  color: #c4dad2;
+}
+
+.primary {
+  background: #16423c !important;
+}
+
+.secondary {
+  background-color: #6a9c89 !important;
+}
+
+.background {
+  background-color: #c4dad2 !important;
+}
+
+.light-grey {
+  background-color: #ececec;
+}
+
+.light {
+  background-color: #f7f7f7 !important;
+}
+
+.beige {
+  background-color: #fff1e0;
+}
+
+.border-primary {
+  border: thin solid #16423c;
+}
+
+.border-beige {
+  border: thin solid #f2cc9d;
+}
+
+/* Buttons */
+
+.primary-button {
+  background-color: #16423c !important;
+  color: #fff !important;
+}
+
+.primary-button:hover {
+  opacity: 0.9 !important;
+}
+.primary-button:active {
+  background-color: #16423c !important;
+}
+
+.google:hover {
+  background-color: #ececec !important;
+}

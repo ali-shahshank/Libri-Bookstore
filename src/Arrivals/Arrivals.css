@@ -1,0 +1,9 @@
+#card {
+  height: 400px;
+}
+
+.card-reading {
+  background-image: url(Reading.png);
+  background-position: center;
+  background-size: cover;
+}

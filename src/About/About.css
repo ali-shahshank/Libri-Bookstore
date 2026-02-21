@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#img-container {
+  height: 600px;
+  width: 1005;
+  background-image: url(/public/AboutImage.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 568px) {
+  #img-container {
+    height: 300px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  #img-container {
+    height: 400px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  #img-container {
+    height: 500px;
+    width: 100%;
+  }
+}
+
+.card:hover {
+  transform: scale(1.04);
+  transition: all 0.4s ease-in-out;
+}

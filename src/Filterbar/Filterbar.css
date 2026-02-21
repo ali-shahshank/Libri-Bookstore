@@ -1,0 +1,8 @@
+#Filterbar .form-check-input:checked,
+#Filterbar .form-check-input:active {
+  background-color: #6a9c89;
+  border-color: #6a9c89 !important;
+  box-shadow: none !important;
+  /* background-color: #16423c !important; */
+  /* border-color: #16423c; */
+}
